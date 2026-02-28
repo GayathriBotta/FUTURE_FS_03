@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Feast | Welcome</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+overflow-x:hidden;
+}
+
+/* MARQUEE */
+.marquee-container{
+width:100%;
+overflow:hidden;
+white-space:nowrap;
+height:170px;
+margin-top:20px;
+}
+
+.marquee{
+display:inline-block;
+animation:marquee 25s linear infinite;
+}
+
+@keyframes marquee{
+0%{transform:translateX(0)}
+100%{transform:translateX(-50%)}
+}
+
+.marquee img{
+height:170px;
+margin:0 20px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.5);
+transition:0.4s;
+}
+
+.marquee img:hover{
+transform:scale(1.1);
+}
+
+/* LOGO */
+.logo-container{
+text-align:center;
+margin:40px 0;
+}
+
+.logo{
+height:140px;
+filter:drop-shadow(0 10px 20px rgba(0,0,0,0.6));
+transition:0.4s;
+}
+
+.logo:hover{
+transform:scale(1.1);
+}
+
+/* BUTTON */
+.enter-btn{
+display:block;
+width:230px;
+margin:30px auto;
+padding:15px 30px;
+background:linear-gradient(45deg,#ff512f,#dd2476);
+color:white;
+border:none;
+border-radius:50px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+box-shadow:0 8px 25px rgba(0,0,0,0.6);
+transition:0.4s;
+text-align:center;
+text-decoration:none;
+}
+
+.enter-btn:hover{
+transform:translateY(-5px) scale(1.05);
+}
+
+/* WELCOME */
+.welcome-text{
+text-align:center;
+padding:20px;
+margin-bottom:40px;
+}
+
+.welcome-text h1{
+font-size:38px;
+background:linear-gradient(45deg,#ffd700,#ff6b6b);
+-webkit-background-clip:text;
+color:transparent;
+margin-bottom:15px;
+}
+
+.welcome-text p{
+font-size:18px;
+color:#ddd;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+/* FEATURES */
+.features{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:20px 20px 60px;
+}
+
+.feature-card{
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:30px;
+width:300px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+transition:0.4s;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+background:rgba(255,255,255,0.2);
+}
+
+.feature-card h3{
+color:#ffd700;
+margin-bottom:15px;
+}
+
+.feature-card p{
+color:#eee;
+font-size:15px;
+line-height:1.6;
+}
+
+@media(max-width:768px){
+.welcome-text h1{
+font-size:28px;
+}
+.marquee img{
+height:120px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="marquee-container">
+<div class="marquee">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0">
+<img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5">
+</div>
+</div>
+
+<div class="logo-container">
+<img src="royal feast.png" alt="Royal Feast Logo" class="logo">
+</div>
+
+<a href="https://goingdigitalweb.vercel.app" class="enter-btn">Enter Royal System</a>
+
+<div class="welcome-text">
+<h1>Welcome to Royal Feast</h1>
+<p>Experience seamless table management, smart order tracking, and automated billing solutions crafted exclusively for modern restaurants and premium dining spaces.</p>
+</div>
+
+<div class="features">
+
+<div class="feature-card">
+<h3>🍽 Smart Table Management</h3>
+<p>Monitor table availability, assign guests instantly, and manage seating with real-time updates.</p>
+</div>
+
+<div class="feature-card">
+<h3>📦 Live Order Tracking</h3>
+<p>Track every order from kitchen to customer with a smooth, intuitive dashboard.</p>
+</div>
+
+<div class="feature-card">
+<h3>💳 Automated Billing</h3>
+<p>Generate fast itemized bills with tax calculations and multiple payment integrations.</p>
+</div>
+
+</div>
+
+<script>
+document.querySelector('.enter-btn').addEventListener('click', function(e){
+e.preventDefault();
+this.style.transform='scale(0.95)';
+setTimeout(()=>{
+window.location.href="https://goingdigitalweb.vercel.app";
+},200);
+});
+</script>
+
+</body>
+</html>
